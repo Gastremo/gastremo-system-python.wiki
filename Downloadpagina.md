@@ -7,5 +7,17 @@
 `instal on windows`
 
 ### instaleren
-Visual studio
+
+>  Visual studio - `visual studio `
+
+> visual studio code - `visual studio code`
+
+
+
+               
+https://github.com/user-attachments/assets/ef42fe87-5f55-40a7-9b21-2f7d5b37e3d1
+
+
+
+
 
