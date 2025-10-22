@@ -13,6 +13,10 @@ Belmansremi@gmail.com
 www.instagram.com/@gastremo
 
 www.facebook.com/@gastremo
+###websites
+www.gastremo.com
+
+www.docs.gastremo.com
 ### exenties
 Gastremo-System-python-exension
 
