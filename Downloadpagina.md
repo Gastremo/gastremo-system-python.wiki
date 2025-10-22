@@ -8,9 +8,9 @@
 
 ### instaleren
 
->  Visual studio - `visual studio `
+>  Visual studio - `visual studio `  www.microsoft.com/visual studio
 
-> visual studio code - `visual studio code`
+> visual studio code - `visual studio code` www.microsoft.com/visual studio code
 
 
 
